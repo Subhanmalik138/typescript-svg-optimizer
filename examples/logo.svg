@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A deliberately bloated logo, for demonstrating svgmin -->
+<svg xmlns="http://www.w3.org/2000/svg" width="120.0000" height="120.0000" viewBox="0 0 120 120">
+  <title>Demo logo</title>
+  <desc>A simple demo logo with a circle and a star.</desc>
+  <defs>
+    <linearGradient id="grad1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff0000" />
+      <stop offset="1" stop-color="#0000ff" />
+    </linearGradient>
+  </defs>
+  <g id="unused-group" fill="#000000" opacity="1">
+  </g>
+  <circle cx="60.000" cy="60.000" r="50.000" fill="url(#grad1)" stroke="#ffffff" stroke-width="1" />
+  <path id="star" d="M 60.000 15.000 L 71.500 48.500 L 106.000 48.500 L 78.000 69.000 L 88.500 102.500 L 60.000 82.000 L 31.500 102.500 L 42.000 69.000 L 14.000 48.500 L 48.500 48.500 Z" fill="#ffff00" stroke="none" />
+  <text x="60" y="115" text-anchor="middle" font-size="10.000" fill="#333333">demo</text>
+</svg>
